@@ -1,8 +1,8 @@
 {
-  "id": "update-AllScript-2.14.0",
+  "id": "update-AllScript-2.15.0",
   "enabled": true,
-  "title": "THÔNG BÁO 9/11/2026 - ALLSCRIPT 2.14.0",
-  "message": "Nội dung cập nhật:\n1. Mode Design: Vùng xử lý thiết kế.\n2. Nâng cấp bảo mật.",
+  "title": "THÔNG BÁO 2/12/2026 - ALLSCRIPT 2.15.0",
+  "message": "Nội dung cập nhật:\n1. Nâng cấp hệ thống AllScript Design.\n2. Nâng cấp dieline: Dieline template, dieline 3D, Dieline 3D Design, Share View 3D...",
   "type": "success",
   "showOnStartup": true,
   "dismissible": true,
