@@ -1,8 +1,8 @@
 {
-  "id": "update-AllScript-2.15.0",
+  "id": "update-AllScript-2.16.0",
   "enabled": true,
-  "title": "THÔNG BÁO 2/12/2026 - ALLSCRIPT 2.15.0",
-  "message": "Nội dung cập nhật:\n1. Nâng cấp hệ thống AllScript Design.\n2. Nâng cấp dieline: Dieline template, dieline 3D, Dieline 3D Design, Share View 3D...",
+  "title": "THÔNG BÁO 25/12/2026 - ALLSCRIPT 2.16.0",
+  "message": "Nội dung cập nhật:\n1. Cập Nhật Tính Năng AllScript Design: Vector/Pixel Brush, Separation Preview Tool, Transparency Tool.\n2. Tối Ưu Bố Cục Giao Diện AllScript Design.\n3. Nâng Cấp Hệ Thống Xử Lý.\n4. Sửa Lỗi Một Số Tính Năng.",
   "type": "success",
   "showOnStartup": true,
   "dismissible": true,

@@ -1,10 +1,10 @@
 {
-  "version": "2.15.0",
+  "version": "2.16.0",
   "releaseDate": "2026-09-27T00:00:00.000Z",
-  "releaseNotes": "THÔNG BÁO CẬP NHẬT - ALLSCRIPT 2.15.0",
+  "releaseNotes": "THÔNG BÁO CẬP NHẬT - ALLSCRIPT 2.16.0",
   "installer": {
-    "url": "https://github.com/NGUYENTRUONGDS/allscript-releases/releases/download/v2.15.0/AllScript-Setup-2.15.0.exe",
-    "sha256": "bfbcdec01141b6bdbbcd338824a39860e18823edc587709dd4f04c7086ca1c4b"
+    "url": "https://github.com/NGUYENTRUONGDS/allscript-releases/releases/download/v2.16.0/AllScript-Setup-2.16.0.exe",
+    "sha256": "d13fd0f380e6f1c17695b1d47646156c54ba182e7c8d25f5f877b9d4f7276974"
   },
   "forceUpdate": true,
   "minRequiredVersion": "2.13.0",
